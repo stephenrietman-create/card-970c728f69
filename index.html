@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Happy Birthday, Markeeta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Homemade+Apple&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#1a0d05;overscroll-behavior:none;touch-action:none}
+#sheet{touch-action:pan-y}
+body{font-family:'Cormorant Garamond',Georgia,serif;color:#fff7e6;user-select:none;-webkit-user-select:none}
+#bg{position:fixed;inset:0;background:radial-gradient(120% 90% at 50% 0%,#ffb347 0%,#e4672b 38%,#7a2a18 72%,#1a0d05 100%);}
+#viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;perspective:2200px}
+#book{position:relative;width:1024px;height:1536px;flex:none;transform-origin:center center;transform-style:preserve-3d;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.page{position:absolute;inset:0;overflow:hidden;background:#000 center/cover no-repeat;transform-origin:left center;transition:transform 1.05s cubic-bezier(.65,.02,.2,1),opacity .6s ease .35s;backface-visibility:hidden;opacity:1;pointer-events:none}
+.page.past{transform:rotateY(-112deg);opacity:0;transition:transform 1.05s cubic-bezier(.65,.02,.2,1),opacity .5s ease .5s}
+.page.future{transform:translateX(0) rotateY(0);opacity:0;transition:opacity .5s}
+.page.cur{opacity:1;pointer-events:auto;z-index:5}
+.page:not(.near):not(.cur){display:none}
+.page:not(.cur) *{animation-play-state:paused!important}
+.page:not(.cur) .flare{display:none}
+.page::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 6%,transparent 94%,rgba(255,200,120,.12));}
+.title{position:absolute;left:0;right:0;top:100px;text-align:center;font-family:'Homemade Apple','Caveat',cursive;font-size:68px;line-height:1.35;color:#3a1405;text-shadow:0 1px 0 rgba(255,236,190,.55),0 0 18px rgba(255,225,160,.55);transform:rotate(-2deg);padding:20px 60px;clip-path:inset(-80px 100% -80px -80px);}
+.title small{display:block;font-family:'Caveat',cursive;font-size:46px;margin-top:6px;color:#4d1c08;font-weight:700;letter-spacing:.5px}
+.page.cur .title{animation:write 2.2s .8s ease-out forwards}
+@keyframes write{to{clip-path:inset(-80px -80px -80px -80px)}}
+.grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(circle at 50% 10%,rgba(255,220,150,.45),transparent 55%)}
+.flare{position:absolute;width:900px;height:900px;left:-200px;top:-300px;background:radial-gradient(circle,rgba(255,225,150,.55),transparent 65%);animation:drift 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(260px,120px) scale(1.2)}}
+/* cover */
+#p0{background-image:url(img/cover.jpg);background-position:center 30%}
+#p0 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,15,0,.35) 0%,transparent 28%,transparent 55%,rgba(40,10,0,.75) 100%)}
+.hb{position:absolute;left:0;right:0;bottom:200px;text-align:center}
+.hb .a{font-family:'Homemade Apple',cursive;font-size:96px;line-height:1.05;color:#ffe9b0;text-shadow:0 4px 22px rgba(120,40,0,.9),0 0 50px rgba(255,180,60,.7)}
+.hb .b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:92px;color:#fff;margin-top:10px;letter-spacing:4px;text-shadow:0 4px 20px rgba(100,30,0,.9)}
+.hb .c{margin-top:46px;font-family:'Caveat',cursive;font-size:46px;color:#ffe3a3;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+/* letter */
+#p1{background-image:url(img/p-letter.jpg)}
+#paper{position:absolute;left:0;top:0;width:794px;height:1123px;transform-origin:0 0;transform:matrix3d(0.85921904,-0.082519489,0,3.5525658e-06,0.10742098,0.97072419,0,3.9351336e-05,0,0,1,0,107,236,0,1);padding:70px 72px;font-family:'Caveat',cursive;font-weight:500;font-size:37px;line-height:1.28;color:#3b2417;overflow:hidden;
+ -webkit-mask-image:linear-gradient(#000 58%,transparent 88%);mask-image:linear-gradient(#000 58%,transparent 88%)}
+#paper::before{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55;
+ background:
+ linear-gradient(90deg,transparent 49.6%,rgba(120,80,30,.28) 50%,rgba(255,255,255,.35) 50.4%,transparent 51%),
+ linear-gradient(0deg,transparent 33%,rgba(120,80,30,.2) 33.2%,rgba(255,255,255,.3) 33.5%,transparent 34%),
+ linear-gradient(0deg,transparent 66%,rgba(120,80,30,.2) 66.2%,rgba(255,255,255,.3) 66.5%,transparent 67%),
+ radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(130,80,25,.35) 100%),
+ url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+#paper p{text-shadow:0 0 1.5px rgba(40,20,5,.45);mix-blend-mode:multiply;filter:blur(.25px)}
+#paper{color:#2a1a10}
+#sheet{background:
+ url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' seed='9'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .35 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>"),
+ radial-gradient(140% 100% at 50% 30%,#fdf6e3 55%,#ecd9ae 100%);
+ box-shadow:inset 0 0 60px rgba(150,100,40,.3),0 20px 80px rgba(0,0,0,.7)}
+#sheet p{text-shadow:0 0 1px rgba(40,20,5,.4)}
+#paper p{margin-bottom:22px}
+#readbtn{position:absolute;left:50%;top:1360px;transform:translateX(-50%);font-family:'Homemade Apple',cursive;font-size:44px;color:#fff;background:linear-gradient(135deg,#f08a3c,#c23b3b);border:none;border-radius:60px;padding:22px 54px;box-shadow:0 10px 40px rgba(120,30,0,.6);animation:pulse2 2s ease-in-out infinite;cursor:pointer;z-index:6;white-space:nowrap}
+@keyframes pulse2{50%{transform:translateX(-50%) scale(1.06)}}
+.arrow{position:fixed;bottom:max(34px,calc(env(safe-area-inset-bottom) + 24px));z-index:25;width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,235,190,.8);background:rgba(60,18,0,.55);color:#ffe9b0;font-size:30px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-bottom:4px;backdrop-filter:blur(4px)}
+#aprev{left:14px}#anext{right:14px}
+.arrow.hide{opacity:0;pointer-events:none}
+#letter{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(30,10,0,.72);}
+#letter.open{display:flex}
+#sheet{position:relative;width:min(94vw,640px);max-height:92dvh;overflow:auto;background:linear-gradient(#fbf2dc,#f3e2bd);border-radius:6px;padding:40px 34px 34px;color:#3b2417;font-family:'Caveat',cursive;font-size:clamp(23px,4.4vw,30px);line-height:1.32;box-shadow:0 20px 80px rgba(0,0,0,.7);user-select:text;-webkit-user-select:text}
+#sheet p{margin-bottom:.9em}
+#sheet .sig{font-family:'Homemade Apple',cursive;font-size:.85em;margin-top:1em}
+#closebtn{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:none;background:#fff7e6;color:#7a2a18;font-size:26px;cursor:pointer;display:none}
+#letter.open ~ #closebtn{display:block}
+/* ui */
+#dots{position:fixed;bottom:max(14px,env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:center;gap:9px;z-index:20;pointer-events:none}
+#dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,235,190,.4);transition:.3s}
+#dots i.on{background:#ffd27a;transform:scale(1.5)}
+#mute{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:30;width:44px;height:44px;border-radius:50%;border:none;background:rgba(40,12,0,.55);color:#ffe3a3;font-size:20px;cursor:pointer;display:none}
+.nav{position:fixed;top:0;bottom:0;width:22vw;z-index:10}
+#prev{left:0}#next{right:0}
+/* end page */
+#pend{background-image:url(img/back.jpg)}
+#pend .shade2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,15,0,.55) 0%,transparent 22%,transparent 62%,rgba(50,12,0,.85) 100%)}
+#pend .t1{position:absolute;left:0;right:0;top:20px;text-align:center;font-family:'Homemade Apple',cursive;font-size:80px;line-height:1.2;color:#fff4d6;text-shadow:0 4px 22px rgba(90,20,0,.9),0 0 40px rgba(255,170,60,.6)}
+#pend .t2{position:absolute;left:0;right:0;top:1190px;text-align:center;font-family:'Caveat',cursive;font-size:58px;color:#ffe3a3;text-shadow:0 2px 12px rgba(60,10,0,.9)}
+#pend .t3{position:absolute;left:0;right:0;top:1290px;text-shadow:0 2px 12px rgba(60,10,0,.9);text-align:center;font-family:'Caveat',cursive;font-size:70px;color:#fff;letter-spacing:6px}
+#restart{position:absolute;left:50%;top:1395px;transform:translateX(-50%);font-family:'Homemade Apple',cursive;font-size:36px;color:#fff;background:linear-gradient(135deg,#f08a3c,#c23b3b);border:none;border-radius:50px;padding:16px 44px;box-shadow:0 8px 30px rgba(90,20,0,.6);cursor:pointer;white-space:nowrap;z-index:6}
+.heart{position:absolute;color:#ffd9a0;opacity:0;font-size:60px;animation:up 6s linear infinite}
+@keyframes up{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-1100px) rotate(20deg);opacity:0}}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="viewport"><div id="book">
+
+<section class="page" id="p0">
+  <div class="shade"></div><div class="flare"></div>
+  <div class="hb"><div class="a">Happy Birthday</div><div class="b">MARKEETA</div><div class="c">tap to open ✦</div></div>
+</section>
+
+<section class="page" id="p1">
+  <div class="title" style="top:50px;font-size:56px;white-space:nowrap;padding:0">A little something for you…</div>
+  <div id="paper"></div>
+  <button id="readbtn">Read my letter ♥</button>
+</section>
+
+<section class="page" id="p2" style="background-image:url(img/p-couple.jpg)">
+  <div class="title">Us, always<small>thirty years and counting</small></div><div class="grain"></div>
+</section>
+
+<section class="page" id="p3" style="background-image:url(img/p-red.jpg)">
+  <div class="title">Your Birthday Gift…<small>it hasn't arrived yet 🤫</small></div><div class="grain"></div>
+</section>
+
+<section class="page" id="p4" style="background-image:url(img/p-s8.jpg)">
+  <div class="title">A 6-Person Sauna<small>full-spectrum light &amp; infrared heat</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p5" style="background-image:url(img/p-s7.jpg)">
+  <div class="title">Step inside…<small>your very own retreat</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p6" style="background-image:url(img/p-s3.jpg)">
+  <div class="title">Starlight overhead<small>colour-changing light therapy</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p7" style="background-image:url(img/p-s4.jpg)">
+  <div class="title">Room to unwind<small>two tiers, plenty of space</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p8" style="background-image:url(img/p-s5.jpg)">
+  <div class="title">Pure comfort<small>just for you</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p9" style="background-image:url(img/p-s2.jpg)">
+  <div class="title">Deep, soothing heat<small>infrared heaters</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p10" style="background-image:url(img/p-s1.jpg)">
+  <div class="title">Everything at your fingertips<small>temperature, lights &amp; music</small></div><div class="grain"></div>
+</section>
+<section class="page" id="p11" style="background-image:url(img/p-s6.jpg)">
+  <div class="title">Coming soon…<small>worth the wait, my love</small></div><div class="grain"></div>
+</section>
+
+<section class="page" id="pend">
+  <div class="shade2"></div><div class="flare"></div>
+  <div class="t1">Happy Birthday,<br>Markeeta</div>
+  <div class="t2">I'd choose you again, every time.</div>
+  <div class="t3">Love, Steve XXOOXX</div>
+  <button id="restart">↺ Back to the start</button>
+</section>
+
+</div></div>
+
+<div class="nav" id="prev"></div><div class="nav" id="next"></div>
+<div id="dots"></div>
+<button class="arrow" id="aprev" aria-label="Back">‹</button>
+<button class="arrow" id="anext" aria-label="Next">›</button>
+<button id="mute" title="Sound">🔊</button>
+
+<div id="letter"><div id="sheet"></div></div>
+<button id="closebtn" aria-label="Close">×</button>
+
+<audio id="song" src="img/mix.m4a" loop preload="auto" playsinline></audio>
+
+<script>
+const LETTER=[
+"Happy birthday, Markeeta. You are the most precious and valuable thing in my life.",
+"I don't say it enough, so I want to use your birthday to say thank you. For everything you do for me and for our family, most of it without being asked and without fuss.",
+"You hold this family together. I know how much of it falls to you, and I don't take any of it for granted.",
+"When I went through my mental health struggles, you were there every step. You never made me feel weak, you were patient, and you backed me when I found it hard to back myself. I got through it because of you, and I'll never forget it. Thank you.",
+"I'm also in awe of your strength. What you went through with your health took real courage, and you did it with grace. We're nearly at ten years clear, and every birthday since has been a gift to me. Next year we'll celebrate properly in Vietnam and Cambodia, and I want you to do nothing but relax and enjoy yourself. You've earned it many times over.",
+"And watching you with Kyren is one of the best things in my life. The patience, the laughing, the pure joy you bring to him. With another baby on the way, I look at what we've got and think I could not be luckier.",
+"Today, I hope you get spoiled and told how loved you are. I see everything you do, Markeeta, and I'm grateful every day.",
+"Happy birthday, my love."
+];
+const SIGN="All my love,<br>Stephen";
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+document.getElementById('paper').innerHTML=LETTER.slice(0,4).map(p=>'<p>'+esc(p)+'</p>').join('');
+document.getElementById('sheet').innerHTML=LETTER.map(p=>'<p>'+esc(p)+'</p>').join('')+'<p class="sig">'+SIGN+'</p>';
+
+const pages=[...document.querySelectorAll('.page')];
+const dots=document.getElementById('dots');
+pages.forEach(()=>dots.appendChild(document.createElement('i')));
+let cur=0,started=false;
+const song=document.getElementById('song'),waves=song,mute=document.getElementById('mute');
+song.volume=1;
+function render(){
+  pages.forEach((p,i)=>{p.classList.toggle('near',Math.abs(i-cur)<=1);p.classList.toggle('cur',i===cur);p.classList.toggle('past',i<cur);p.classList.toggle('future',i>cur);
+    if(i!==cur){const t=p.querySelector('.title');if(t){t.style.animation='none';void t.offsetWidth;t.style.animation='';}}});
+  [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===cur));
+  document.getElementById('aprev').classList.toggle('hide',cur===0);
+  document.getElementById('anext').classList.toggle('hide',cur===pages.length-1);
+}
+let lastNav=0;
+function step(d){
+  const now=Date.now();
+  if(now-lastNav<750)return;
+  const n=cur+d;
+  if(n<0||n>=pages.length)return;
+  lastNav=now;
+  go(n);
+}
+function go(n){
+  if(n<0||n>=pages.length)return;
+  if(!started){started=true;startAudio();}
+  cur=n;render();
+}
+let muted=false,blobbed=false;
+function toBlobs(){
+  if(blobbed)return;blobbed=true;
+  [song,waves].forEach(el=>{
+    if(!el.src.startsWith('data:'))return;
+    try{
+      const bin=atob(el.src.split(',')[1]);const u=new Uint8Array(bin.length);
+      for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+      el.src=URL.createObjectURL(new Blob([u],{type:'audio/mp4'}));el.load();
+    }catch(_){}
+  });
+}
+function startAudio(){
+  mute.style.display='block';
+  if(muted)return;
+  [song,waves].forEach(a=>{if(a.paused)a.play().catch(()=>{});});
+}
+const evs=['pointerup','touchend','click','keydown'];
+function kick(){started=true;startAudio();}
+evs.forEach(e=>window.addEventListener(e,kick,true));
+window.addEventListener('load',kick);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick();});
+window.addEventListener('pageshow',kick);
+['gesturestart','gesturechange','gestureend'].forEach(e=>document.addEventListener(e,ev=>ev.preventDefault()));
+[song,waves].forEach(a=>a.setAttribute('playsinline',''));
+toBlobs();kick();
+mute.onclick=e=>{e.stopPropagation();muted=!muted;song.muted=muted;waves.muted=muted;if(muted){song.pause();waves.pause();}else startAudio();mute.textContent=muted?'🔇':'🔊';};
+document.getElementById('next').onclick=()=>step(1);
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('anext').onclick=e=>{e.stopPropagation();step(1)};
+document.getElementById('aprev').onclick=e=>{e.stopPropagation();step(-1)};
+document.getElementById('restart').onclick=e=>{e.stopPropagation();lastNav=Date.now();go(0)};
+pages[0].addEventListener('click',()=>step(1));
+addEventListener('keydown',e=>{if(letter.classList.contains('open')){if(e.key==='Escape')closeLetter();return}
+  if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+let sx=null;
+let sy=null,swiped=false;
+addEventListener('touchstart',e=>{if(letter.classList.contains('open')||e.target.closest('.arrow,#readbtn,#mute,#restart')){sx=null;return}sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
+addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){swiped=true;setTimeout(()=>swiped=false,400);step(dx<0?1:-1);}});
+const letter=document.getElementById('letter'),sheet=document.getElementById('sheet');
+function openLetter(){letter.classList.add('open');sheet.scrollTop=0}
+function closeLetter(){letter.classList.remove('open')}
+document.getElementById('readbtn').onclick=e=>{e.stopPropagation();openLetter()};
+document.getElementById('closebtn').onclick=closeLetter;
+letter.addEventListener('click',e=>{if(e.target===letter)closeLetter()});
+function fit(){
+  const vv=window.visualViewport;
+  const w=(vv&&vv.width)||innerWidth||document.documentElement.clientWidth,h=(vv&&vv.height)||innerHeight||document.documentElement.clientHeight;
+  if(!w||!h)return;
+  const s=Math.min(w/1024,h/1536);
+  document.getElementById('book').style.transform='scale('+s+')';
+  const dots=document.getElementById('dots');
+}
+addEventListener('resize',fit);addEventListener('orientationchange',()=>setTimeout(fit,200));addEventListener('pageshow',fit);addEventListener('load',fit);if(window.visualViewport)visualViewport.addEventListener('resize',fit);fit();
+// floating hearts on the finale
+const end=document.getElementById('pend');
+for(let i=0;i<14;i++){const h=document.createElement('div');h.className='heart';h.textContent=i%2?'♥':'✦';h.style.left=(Math.random()*95)+'%';h.style.top=(1100+Math.random()*400)+'px';h.style.animationDelay=(Math.random()*6)+'s';h.style.fontSize=(30+Math.random()*50)+'px';end.appendChild(h);}
+render();
+</script>
+</body>
+</html>
